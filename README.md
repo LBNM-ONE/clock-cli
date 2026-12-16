@@ -6,7 +6,7 @@
 
 **A minimal, full-screen clock for your terminal.** Big connected block digits, calm colors, and settings you can change without leaving the clock.
 
-![Four clock-cli themes: violet, forest, ember and midnight](screenshots/collage.png)
+![Four clock-cli themes: mono black, forest, ember and midnight](screenshots/collage.png)
 
 ## Features
 
@@ -78,7 +78,7 @@ Settings include the selected theme, whether seconds are shown, the 12/24-hour f
 
 ## Screenshots
 
-The collage above shows four themes. All five original screenshots are included in [`screenshots/`](screenshots/):
+The collage above shows the mono, forest, ember, and midnight themes. All five original screenshots are included in [`screenshots/`](screenshots/):
 
 - [Violet](screenshots/clock-19-25-19.png)
 - [Forest](screenshots/clock-19-25-11.png)
