@@ -1,5 +1,4 @@
 # clock-cli
-
 ![Rust](https://img.shields.io/badge/Rust-1.74%2B-orange?logo=rust&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey?logo=linux&logoColor=white)
 ![Interface](https://img.shields.io/badge/interface-terminal-blue)
