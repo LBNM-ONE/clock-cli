@@ -6,7 +6,7 @@
 
 **A minimal, full-screen clock for your terminal.** Big connected block digits, calm colors, and settings you can change without leaving the clock.
 
-![Four clock-cli themes: mono black, forest, ember and midnight](screenshots/collage.png)
+![Four clock-cli themes: mono black, forest, ember and midnight](screenshots/collage-mono.png)
 
 ## Features
 
